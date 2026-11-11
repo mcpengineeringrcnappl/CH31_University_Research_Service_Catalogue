@@ -1,0 +1,150 @@
+{
+  "chapter": 31,
+  "title": "University Research Service Catalogue",
+  "concept": "Server Registry, Discovery, Catalogues and Capability Governance",
+  "domain": "Higher Education",
+  "policy": "Require metadata quality, ownership, approval, deprecation and discoverability policy.",
+  "entities": [
+    "Service",
+    "capability",
+    "owner",
+    "classification",
+    "approval",
+    "lifecycle state"
+  ],
+  "capabilities": [
+    {
+      "name": "capability_registration",
+      "description": "Capability registration",
+      "server": "primary"
+    },
+    {
+      "name": "metadata_search",
+      "description": "metadata search",
+      "server": "primary"
+    },
+    {
+      "name": "owner_attestation",
+      "description": "owner attestation",
+      "server": "primary"
+    },
+    {
+      "name": "lifecycle_status",
+      "description": "lifecycle status",
+      "server": "primary"
+    }
+  ],
+  "servers": [
+    "primary"
+  ],
+  "read_only": false,
+  "workflow": "catalogue-review",
+  "records": [
+    {
+      "id": "16905489-d2f4-4a20-8b24-c397bb5cb9c0",
+      "workspace": "workspace-east",
+      "subject": "subject-alpha",
+      "encounter": "encounter-alpha",
+      "title": "Service / synthetic alpha",
+      "kind": "Service",
+      "data": {
+        "service": "Synthetic research context",
+        "owner": "research-team",
+        "classification": "restricted",
+        "schema_version": "1.0",
+        "lifecycle": "active"
+      }
+    },
+    {
+      "id": "492617fa-0674-42f6-9634-3babdff96b4c",
+      "workspace": "workspace-east",
+      "subject": "subject-beta",
+      "encounter": "encounter-beta",
+      "title": "Service / synthetic beta",
+      "kind": "Service",
+      "data": {
+        "service": "Synthetic research context",
+        "owner": "research-team",
+        "classification": "restricted",
+        "schema_version": "1.0",
+        "lifecycle": "active"
+      }
+    },
+    {
+      "id": "a6e28bd9-ba0d-4440-ac14-5368078094f2",
+      "workspace": "workspace-west",
+      "subject": "subject-alpha",
+      "encounter": "encounter-alpha",
+      "title": "Service / synthetic alpha",
+      "kind": "Service",
+      "data": {
+        "service": "Synthetic research context",
+        "owner": "research-team",
+        "classification": "restricted",
+        "schema_version": "1.0",
+        "lifecycle": "active"
+      }
+    },
+    {
+      "id": "4b0ceec4-e99d-46c9-87af-63b08703d591",
+      "workspace": "workspace-west",
+      "subject": "subject-beta",
+      "encounter": "encounter-beta",
+      "title": "Service / synthetic beta",
+      "kind": "Service",
+      "data": {
+        "service": "Synthetic research context",
+        "owner": "research-team",
+        "classification": "restricted",
+        "schema_version": "1.0",
+        "lifecycle": "active"
+      }
+    }
+  ],
+  "example_parameters": {},
+  "denied_parameters": null,
+  "parameter_schema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "record_schema": {
+    "type": "object",
+    "properties": {
+      "service": {
+        "type": "string"
+      },
+      "owner": {
+        "type": "string"
+      },
+      "classification": {
+        "type": "string"
+      },
+      "schema_version": {
+        "type": "string"
+      },
+      "lifecycle": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "service",
+      "owner",
+      "classification",
+      "schema_version",
+      "lifecycle"
+    ]
+  },
+  "ui_port": 5204,
+  "api_port": 8031,
+  "accent": "#745381",
+  "personas": [
+    "Researcher",
+    "library administrator",
+    "service owner"
+  ],
+  "limitations": [
+    "Synthetic fixtures only; no external-system operation, professional decision or compliance certification.",
+    "Public local demo identities are not production authentication."
+  ]
+}

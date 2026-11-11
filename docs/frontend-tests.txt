@@ -1,0 +1,15 @@
+
+> mcp-ch31-university-research-service-catalogue@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.0 /tmp/chapter-frontend-ish8OJ
+
+ ✓ src/WorkflowLifecycle.test.tsx (2 tests) 88ms
+ ✓ src/learning.test.tsx (10 tests) 231ms
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  17:24:16
+   Duration  908ms (environment 38%, tests 23%, transform 18%, setup 13%, import 8%)
+
